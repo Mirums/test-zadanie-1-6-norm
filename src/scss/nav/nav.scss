@@ -1,0 +1,32 @@
+@media (max-width: 1365px) {
+  .nav{
+  z-index: 12;
+  position: fixed;
+  max-width: 320px;
+  padding-left: 24px;
+  height: 100%;
+  flex-direction: column;
+  box-shadow: 16px 0 52px 0 #0E185033;
+  background-color: #FFFFFF;
+  display: none;
+    @media (max-width: 321px){
+      width: 320px;
+  }
+}
+
+.nav.active{
+  display: flex;
+  flex-direction: column;
+}
+}
+@media (min-width: 1366px) {
+  .nav{
+    padding-left: 24px;
+    padding-right: 24px;
+    position: fixed;
+    height: 100%;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+  }  
+}

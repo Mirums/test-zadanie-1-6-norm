@@ -1,0 +1,33 @@
+.swiper{
+  padding-bottom: 30px;
+  padding-left: 16px;
+}
+.swiper-slide{
+  box-sizing: border-box;
+  border: 1px solid #EAEAEA;
+  border-radius: 8px;
+  background-color: #FFFFFF; 
+  width: 240px;
+  padding: 16px 16px;
+  display: flex;
+  justify-content: space-between;
+}
+.swiper-pagination-bullet-active{
+  background-color: #B5B6BC;
+}
+.swiper-pagination-bullet{
+  background-color: #DDDDDD;
+}
+@media (min-width: 768px) {
+  .swiper-wrapper{
+    flex-wrap: wrap;
+  }
+  .swiper-slide{
+    width: 224px;
+    margin-left: 24px;
+    margin-bottom: 16px;
+  }
+  .swiper{
+  padding-bottom: 0;
+}
+}

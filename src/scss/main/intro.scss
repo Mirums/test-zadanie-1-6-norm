@@ -1,0 +1,41 @@
+.intro{
+  display: flex;
+  align-items: center;
+  font-family: TT-Lakes;
+  margin-right: 30px;
+  padding-top: 42px;
+  @media (min-width: 1366) {
+   
+  }
+}
+.intro__h1{
+  font-size: 28px;
+  font-weight: 700;
+  padding-left: 16px;
+  position: relative;
+}
+.intro__h1::before{
+  content: '';
+  width: 5px;
+  height: 41px;
+  background-image: url(../img/main__h1-highlight.svg);
+  background-repeat: no-repeat;
+  position: absolute;
+  left: 0;
+}
+@media (max-width: 1365px) {
+  .intro__p, .intro__button{
+    display: none;
+  }
+}
+@media (min-width: 1366px){
+  .intro__p--repair{
+    margin-left: auto;
+  }
+  .intro__p--checkstatus{
+    margin-left: 32px;
+  }
+  .intro__button{
+    margin-left: 8px;
+  }
+}

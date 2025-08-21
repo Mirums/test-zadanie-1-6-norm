@@ -1,0 +1,26 @@
+.inputs{
+  margin: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  @media (min-width: 1366px) {
+    margin-left: 32px;
+  }
+}
+.inputs__text{
+  border: 1px solid #EAEAEA;
+  border-radius: 8px;
+  color: $grey;
+  height: 48px;
+}
+.inputs__text--user-message{
+   padding-bottom: 64px;
+}
+input::placeholder{
+  font-family: TT-Lakes;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.2px;
+  padding-left: 16px;
+}

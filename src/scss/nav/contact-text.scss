@@ -1,0 +1,13 @@
+.contact-text{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.contact-text__mail, .contact-text__phone{
+  font-family: TT-Lakes;
+}
+.contact-text__phone{
+  font-weight: 700;
+  font-size: 24px;
+}

@@ -1,0 +1,14 @@
+.language-selector{
+  display: flex;
+  gap: 7px;
+  margin-bottom: 32px;
+}
+.language-selector__button{
+  font-family: TT-Lakes;
+  text-transform: uppercase;
+}
+.language-selector__button:hover{
+  color: $grey;
+  transform: scale(1.2);
+  transition-duration: 1s;
+}

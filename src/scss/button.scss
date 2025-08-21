@@ -1,0 +1,70 @@
+.button{
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  background-repeat: no-repeat;
+  background-position: 10px 10px;
+}
+.button--fill{
+  background-color: $pink;
+}
+.button--close{
+  background-image: url(../img/close.svg);
+}
+.button--search{
+  background-image: url(../img/search.svg);
+  margin-left: 60px;
+  margin-right: 24px;
+}
+.button--phonecall{
+  background-image: url(../img/phonecall.svg);
+}
+.button--message{
+  background-image: url(../img/message.svg);
+}
+.button--contacts{
+  background-image: url(../img/contacts.svg);
+}
+.button--menu{
+  background-image: url(../img/menu.svg);
+  background-position: 12px;
+}
+.button--repair{
+  background-image: url(../img/repair.svg);
+}
+.button--checkstatus{
+  background-image: url(../img/checkstatus.svg);
+  background-position: 12px;
+  
+}
+.button:hover{
+  transform: scale(1.1);
+  transition-duration: 1s;
+}
+.button--border{
+  border: 1px solid $pink;
+  border-radius: 50%;
+}
+.button--next{
+  background-image: url(../img/go.svg);
+  background-position: 15px;
+}
+.button--text{
+  background-color: $pink;
+  border-radius: 30px;
+  padding-left: 12px;
+  padding-right: 40px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  position: relative;
+}
+.button--text::after{
+  content:'';
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  background-image: url(../img/order-button.svg);
+  background-repeat: no-repeat;
+  top: 10px;
+  left: 95px;
+}

@@ -1,0 +1,60 @@
+//Удалялка снизу
+.header{
+  z-index: 10;
+  position: relative;
+  background-color: #FFFFFF;
+  padding: 18px 16px;
+  border-bottom: 1px solid $divider-color;
+  display: flex;
+  gap: 16px;
+  @media (min-width: 321px) {
+    padding: 19px 24px;
+  }
+  @media (min-width: 1365px){
+    display: none;
+  }
+}
+.header__right-parameters{
+margin-left: auto;
+}
+.header__button--phonecall,
+.header__button--message,
+.header__button--contacts{
+   @media (max-width: 767px) {
+    display: none;
+  }  
+}
+.header__button--repair{
+  position: relative;
+  margin-left: 35px;
+  @media (max-width: 767px){
+    margin-left: 0;
+  }
+}
+.header__button--repair::before{
+  content: '';
+  position: absolute;
+  display: block;
+  width: 3px;
+  height: 33px;
+  background-image: url(../img/divider.svg);
+  top: 5px;
+  right: 55px;
+}
+@media (min-width: 768px) {
+  .header__logo-company-image{
+  position: relative;
+  display: inline-block;
+  padding-left: 22px;
+}
+.header__logo-company-image::before{
+  content: '';
+  position: absolute;
+  display: block;
+  width: 3px;
+  height: 33px;
+  background-image: url(../img/divider.svg);
+  top: 5px;
+  left: 0px;
+}
+}

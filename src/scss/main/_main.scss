@@ -1,0 +1,291 @@
+.main{
+  background-color: #F8F8F8;
+  position: relative;
+  z-index: 10;
+  @media (min-width: 1366px) {
+  margin-left: 320px;
+  }
+}
+.main__carousel{
+  display: flex;
+  overflow-x: scroll;
+  margin-top: 24px;
+  padding-left: 16px;
+  margin-bottom: 24px;
+
+  position: relative;
+  @media (min-width: 1366px) {
+    overflow-x: visible;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 1365px) {
+      .main__carousel, .brands, .devices, .prices{
+    -webkit-mask-image: linear-gradient(to right, black 90%, transparent 100%);
+  mask-image: linear-gradient(to right, black 90%, transparent 100%); 
+  }  
+}
+.main__carousel-item{
+  padding-left: 17px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-right: 9px;
+  text-wrap: nowrap;
+  font-family: TT-Lakes;
+  color: $grey;
+}
+.main__carousel-item--selected{
+  padding: 8px 22px;
+  border: 2px solid $border-color;
+  background-color: #ffffff;
+  border-radius: 6px;
+}
+.main__p{
+
+  font-family: TT-Lakes;
+  font-size: 14px;
+  line-height: 18px;
+  margin: 16px;
+  letter-spacing: 0.2px;
+}
+.button__read-more{
+  padding-left: 42px;
+  margin-bottom: 16px;
+  font-family: TT-Lakes;
+  font-weight: 500;
+  text-wrap: nowrap;
+  position: relative;
+}
+.button__read-more::before{
+  content: "";
+  display: block;
+  position: absolute;
+  width: 8px;
+  height: 11px;
+  background-image: url(../img/read-more.svg);
+  left: 25px;
+  bottom: 15px;
+}
+.button__read-more.active::before{
+  background-image: url(../img/hidden-more.svg);
+}
+.main__image{
+  width: 100%;
+  margin-bottom: 24px;
+}
+.main__h3{
+  font-family: TT-Lakes;
+  color: $grey;
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: uppercase;
+  padding: 16px 16px;
+  margin-bottom: 16px;
+  letter-spacing: -0.2px;
+  background: linear-gradient(to right, #F8F8F8, #FFFFFF);
+  border-top: 1px solid $border-color;
+}
+.devices__swiper-slide{
+  height: 160px;
+}
+.devices__p{
+  font-family: TT-Lakes;
+  font-size: 16px;
+  font-weight: 500;
+  color: $black;
+}
+.devices__button{
+  align-self: flex-end;
+}
+.prices__swiper-slide{
+  width: 260px !important;
+  display: grid !important;
+  flex-direction: column;
+  height: 200px;
+  padding: 16px;
+   grid-template-columns: repeat(2, 1fr); 
+  grid-template-rows: repeat(3, 1fr);  
+  gap: 16px;
+  grid-template-areas: 
+  'a a'
+  'b b'
+  'c button';
+}
+.prices__field--service{
+grid-area: a;
+}
+.prices__field--price{
+  grid-area: b;
+}
+.prices__field--time{
+  grid-area: c;
+}
+.prices__type{
+  font-family: TT-Lakes;
+  color: $grey;
+  font-size: 14px;
+  font-weight: 500;
+}
+.prices__p{
+  font-family: TT-Lakes;
+  font-weight: 400;
+  font-size: 14px;
+  color: $black;
+  display: inline-block;
+  letter-spacing: 0.2px;
+  line-height: 18px;
+}
+.prices__button{
+  justify-self: end;
+  grid-area: button;
+   align-self: center;
+  width: 118px;
+  font-size: 12px;
+  color: #FFFFFF;
+  font-family: TT-Lakes;
+  font-weight: 700;
+  text-transform: uppercase;
+  height: 30px;
+}
+.main__button{
+  display: block;
+  font-family: TT-Lakes;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.2px;
+  margin-left: 16px;
+  width: auto;
+  height: auto;
+  font-size: 16px;
+  margin-right: 50px;
+  text-align: left;
+  position: relative;
+  margin-bottom: 50px;
+}
+.main__button::before{ 
+  content: ''; 
+  width: 7px; 
+  height: 12px; 
+  background-image: url(../img/go.svg); 
+  position: absolute; 
+  top: 31px;
+  left: 110px; 
+  @media (min-width: 358px ) {
+    left: 300px;
+    top: 6px;
+  }
+}
+.offer-text{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: TT-Lakes;
+  text-align: center;
+  font-weight: 500;
+  color: $grey;
+  font-size: 14px;
+  line-height: 16px;
+}
+.offer-text__p:last-child{
+  margin-bottom: 19px;
+}
+@media (max-width: 767px) {
+  .button__read-more{
+    display: none;
+  }
+}
+@media (min-width: 767px) {
+  .main__about-us{
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+
+  gap: 20px; 
+  margin-left: 24px;
+  margin-right: 24px;
+  } 
+  .main__about-us > * {
+  flex: 1; 
+}
+  .main__image{
+    max-width: 360px;
+  }
+  .swiper{
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  .button__read-more{
+    margin-left: 24px;
+  }
+  .prices{
+    display: none;
+  }
+  .offer-text{
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 25px 24px;
+  }
+  .offer-text__p--left{
+    text-align: left;
+    width: 500px;
+  }
+  .offer-text__p--center{
+    text-align: center ;
+    width: 500px;
+  }
+  .offer-text__p--right{
+    text-align: right;
+  }
+  .devices__swiper, .brands__slider{
+      max-height: 165px;
+      transition: max-height 0.3s ease;
+      padding-left: 32px;
+      overflow: hidden;
+  }
+  .swiper-expanded{
+      max-height: 500px;
+  }
+  .main__p{
+    margin-left: 24px;
+  }
+}
+/* по умолчанию (мобилка) — показываем только первый абзац */
+.main__p:nth-of-type(2),
+.read-more__extra {
+  display: none;
+}
+
+/* когда раскрыто — показываем все скрытые части */
+.read-more__text.expanded .main__p:nth-of-type(2),
+.read-more__text.expanded .read-more__extra {
+  display: block;
+}
+
+/* планшет — открываем второй абзац до конца первой части, хвост пока скрыт */
+@media (min-width: 767px) {
+  .main__p:nth-of-type(2) {
+    display: block;
+  }
+  .tablet-hidden {
+    display: none;
+  }
+  .read-more__text.expanded .tablet-hidden {
+    display: inline;
+  }
+}
+
+/* ПК — показываем второй полностью, но скрываем extra, раскрывается по кнопке */
+@media (min-width: 1366px) {
+  .main__image{
+    max-width: 531px;
+  }
+  .tablet-hidden {
+    display: inline;
+  }
+  .read-more__extra {
+    display: none;
+  }
+  .read-more__text.expanded .read-more__extra {
+    display: block;
+  }
+}
